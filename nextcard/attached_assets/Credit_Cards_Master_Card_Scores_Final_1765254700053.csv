@@ -1,0 +1,63 @@
+bank_name,card_name,category_1,Base Reward Structure,base_reward_rate,joining_fees,multiplier_reward_rate,multiplier_category,miltiplier_lockin,joining_benefits,joining_benefit_value,milestone_1_amount,milestone_1_value,milestone_2_amount,milestone_2_value,spend_1l,spend_3l,spend_5l,spend_10l,spend_15l,spend_25l
+HDFC Bank,Millenia,Shopping cashback,Cashback Points,1.00%,1000,5.00%,Online Spends (Excl. Fuel/Wallet/Rent/EMI),FALSE,Gift Voucher,1000,100000,0,,,1000,3000,5000,10000,15000,25000
+HDFC Bank,Indian Oil,Fuel,Reward Points,2.00%,500,5.00%,Indian Oil Outlets,TRUE,Bonus Points,500,50000,500,,,2000,6000,10000,20000,30000,50000
+HDFC Bank,Pixel play,Shopping cashback,Cashback Points,0.50%,2500,5.00%,Pick 2 Categories,FALSE,Complimentary Amazon Prime Membership,1500,100000,2500,,,-500,500,1500,4000,6500,11500
+HDFC Bank,Freedom,Entry-level Rewards,Reward Points,1.00%,500,10.00%,Birthday Spends,FALSE,Welcome Points,500,50000,500,90000,1000,1000,3000,5000,10000,15000,25000
+HDFC Bank,Infinia,Super Premium Lifestyle,Reward Points,3.30%,12500,10.00%,Travel/Dining on SmartBuy,TRUE,Complimentary Club Vistara Gold / Marriott Bonvoy Silver,12500,1000000,25000,,,3300,9900,16500,33000,49500,82500
+HDFC Bank,Diners club black,Super Premium Lifestyle,Reward Points,3.30%,10000,10.00%,Travel/Dining on SmartBuy,TRUE,Complimentary Memberships,10000,800000,,,,3300,9900,16500,33000,49500,82500
+HDFC Bank,Moneyback+,Shopping cashback,Cashback Points,0.50%,500,2.00%,Online Spends (Excl. Fuel/Wallet/Rent/EMI),FALSE,Gift Voucher,125,,,,,125,1125,2125,4625,7125,12125
+HDFC Bank,Swiggy,Food,Swiggy Money,1.00%,500,10.00%,Swiggy Spends,TRUE,Swiggy Vouchers,500,10%,180000,,,1000,3000,5000,10000,15000,25000
+HDFC Bank,Tata neu plus,Shopping cashback,NeuCoins,1.00%,499,2.00%,Tata Neu App Spends,TRUE,NeuCoins Equivalent,499,,,,,1000,3000,5000,10000,15000,25000
+HDFC Bank,Tata neu infinity,Shopping cashback,NeuCoins,1.50%,1499,5.00%,Tata Neu App Spends,TRUE,NeuCoins Equivalent,1499,400000,2500,700000,7500,1500,4500,7500,15000,22500,37500
+HDFC Bank,Phonepe HDFC Bank Uno,UPI,Reward Points,0.50%,499,5.00%,Utility & PhonePe Spends,FALSE,PhonePe Voucher,499,,,,,500,1500,2500,5000,7500,12500
+HDFC Bank,Marriott bonvoy,Hotel Travel,Bonvoy Points,1.50%,3000,4.00%,Marriott Spends,TRUE,Complimentary Night Stay,3000,,,,,1500,4500,7500,15000,22500,37500
+HDFC Bank,IRCTC,Travel Railway,Reward Points,1.00%,500,5.00%,IRCTC Bookings,TRUE,IRCTC Vouchers,500,,,,,1000,3000,5000,10000,15000,25000
+HDFC Bank,Diners club privilege,Premium Lifestyle,Reward Points,2.00%,2500,5.00%,Retail Spends,FALSE,Complimentary Memberships,2500,500000,,,,2000,6000,10000,20000,30000,50000
+HDFC Bank,Shoppers stop,Shopping cashback,Reward Points,1.00%,1000,5.00%,Shoppers Stop Outlets,TRUE,Gift Voucher,1000,,,,,1000,3000,5000,10000,15000,25000
+HDFC Bank,Shoppers stop black,Premium Lifestyle,Reward Points,2.00%,4500,10.00%,Shoppers Stop Outlets,TRUE,Gift Voucher & Membership,4500,,,,,2000,6000,10000,20000,30000,50000
+HDFC Bank,Regalia gold,Premium Lifestyle,Reward Points,1.50%,2500,5.00%,Retail & International Spends,TRUE,Gift Voucher,2500,800000,15000,,,1500,4500,7500,15000,22500,37500
+ICICI Bank,Coral,Lifestyle,Reward Points,0.50%,500,2.00%,Dining & Groceries,FALSE,Welcome Vouchers,500,,,,,500,1500,2500,5000,7500,12500
+ICICI Bank,Rubyx,Premium Lifestyle,Reward Points,1.00%,2000,2.00%,International Spends,TRUE,Complimentary Domestic Lounge Access,2000,,,,,1000,3000,5000,10000,15000,25000
+ICICI Bank,Sapphiro,Premium Lifestyle,Reward Points,1.00%,3000,2.00%,International Spends,TRUE,Complimentary Domestic Lounge Access & Vouchers,3000,,,,,1000,3000,5000,10000,15000,25000
+ICICI Bank,Emeralde Private (Metal),Super Premium Lifestyle,Reward Points,1.50%,50000,2.50%,International Spends,TRUE,Luxury Vouchers & Memberships,50000,,,,,1500,4500,7500,15000,22500,37500
+ICICI Bank,Platinum Chip,Entry-level Rewards,Reward Points,0.50%,0,1.00%,Departmental & Groceries,FALSE,No Joining Fees,0,300000,4000,,,500,1500,2500,5000,7500,12500
+ICICI Bank,Amazon Pay ICICI,Shopping cashback,Cashback,1.00%,0,5.00%,Amazon India Spends,TRUE,No Joining Fees,0,250000,12500,,,1000,3000,5000,10000,15000,25000
+ICICI Bank,HPCL (Coral/Super Saver),Fuel,Reward Points,1.00%,500,5.00%,HPCL Outlets,TRUE,Bonus Points,500,,,,,1000,3000,5000,10000,15000,25000
+ICICI Bank,MakeMyTrip ICICI,Travel,MMT Milestones,1.00%,500,4.00%,MakeMyTrip Spends,TRUE,MMT Vouchers,500,,,,,1000,3000,5000,10000,15000,25000
+ICICI Bank,Adani One ICICI Platinum,Travel,Adani One Points,1.00%,500,5.00%,Adani One App Spends,TRUE,Adani One Vouchers,500,Silver -> Gold,2500,Gold -> Platinum,5000,1000,3000,5000,10000,15000,25000
+ICICI Bank,Manchester United (Platinum/Signature),Sports,Reward Points,1.00%,500,4.00%,Manchester United Spends,FALSE,Welcome Vouchers,500,,,,,1000,3000,5000,10000,15000,25000
+ICICI Bank,Expressions Credit Card,Lifestyle,Reward Points,0.50%,500,2.00%,Retail Spends,FALSE,Customizable Card Design,500,Welcome Bonus,1250,,,500,1500,2500,5000,7500,12500
+Axis Bank,Axis Bank Ace Credit Card,Shopping cashback,Cashback,1.50%,499,5.00%,Utility Bill Payments (Via Google Pay),TRUE,Welcome Cashback,499,,,,,1500,4500,7500,15000,22500,37500
+Axis Bank,Axis Bank Neo Credit Card,Entry-level Rewards,EDGE Rewards,0.50%,250,1.00%,Online Spends,FALSE,Amazon Gift Voucher,250,100000,2000,200000,2000,500,1500,2500,5000,7500,12500
+Axis Bank,Axis Bank My Zone Credit Card,Lifestyle,EDGE Rewards,0.50%,500,4.00%,Movie & Dining Spends,FALSE,SonyLiv Premium Subscription,500,,,,,500,1500,2500,5000,7500,12500
+Axis Bank,Axis Bank Select Credit Card,Premium Lifestyle,EDGE Rewards,2.00%,3000,3.00%,International Spends,TRUE,Amazon Voucher,3000,,,,,2000,6000,10000,20000,30000,50000
+Axis Bank,Axis Bank Privilege Credit Card,Travel,EDGE Rewards,1.50%,1500,2.00%,Travel Spends,FALSE,Travel Vouchers,1500,,,,,1500,4500,7500,15000,22500,37500
+Axis Bank,Axis Bank Magnus Credit Card,Super Premium Lifestyle,EDGE Rewards,2.40%,12500,5.00%,Travel & International Spends,TRUE,Complimentary Flight Ticket or Vouchers,12500,,,,,2400,7200,12000,24000,36000,60000
+Axis Bank,Axis Bank Reserve Credit Card,Super Premium Lifestyle,EDGE Rewards,3.00%,50000,6.00%,International & Luxury Spends,TRUE,Luxury Vouchers & Memberships,50000,,,,,3000,9000,15000,30000,45000,75000
+Axis Bank,Axis Bank Atlas Credit Card,Travel,Axis Miles,7.20%,5000,18.00%,Travel Bookings,TRUE,Bonus Miles,9000,300000,9000,750000,9000,11200,25600,40000,76000,112000,184000
+Axis Bank,Axis Bank Vistara Signature Credit Card,Travel,CV Points,1.50%,3000,4.00%,Vistara Bookings,TRUE,Complimentary Economy Class Ticket,3000,6+ Transaction/ Month 1000+ Each,1000,,,1500,4500,7500,15000,22500,37500
+Axis Bank,Flipkart Axis Bank Credit Card,Shopping cashback,Cashback,1.50%,500,5.00%,Flipkart Spends,TRUE,Flipkart Voucher,500,190000,15000,400000,25000+ 1 hotel voucher,1500,4500,257501,265001,272501,287501
+Axis Bank,IndianOil Axis Bank Credit Card,Fuel,EDGE Rewards,1.00%,500,5.00%,Indian Oil Outlets,TRUE,Bonus Points,500,welcome gift,11000,, ,1000,3000,5000,10000,15000,25000
+Axis Bank,Axis Bank Burgundy Private Credit Card,Super Premium Lifestyle,EDGE Rewards,3.00%,50000,6.00%,International & Luxury Spends,TRUE,Luxury Vouchers & Memberships,50000,,,,,3000,9000,15000,30000,45000,75000
+SBI,SimplyCLICK SBI Card,Online,Reward Points,1.00%,499,10.00%,"Online Partners (Amazon, BookMyShow, etc.)",FALSE,Amazon Gift Card,500,,,,,1001,3001,5001,10001,15001,25001
+SBI,SimplySAVE SBI Card,Retail,Reward Points,0.50%,499,1.00%,"Dining, Movies, Departmental Stores",FALSE,2000 Bonus Points,500,,,,,501,1501,2501,5001,7501,12501
+SBI,Cashback SBI Card,Shopping cashback,Cashback,1.00%,999,5.00%,Online Spends (Excl. Fuel/Wallet/Rent/EMI),FALSE,Joining Cashback,1000,,,,,1001,3001,5001,10001,15001,25001
+SBI,Flipkart SBI Credit Card,Shopping cashback,Cashback,1.00%,500,5.00%,Flipkart Spends,TRUE,Flipkart Voucher,500,,,,,1000,3000,5000,10000,15000,25000
+SBI,BPCL SBI Card,Fuel,Reward Points,1.00%,500,4.00%,BPCL Outlets,TRUE,Bonus Points,500,,,,,1000,3000,5000,10000,15000,25000
+SBI,IRCTC SBI Platinum Card,Travel Railway,Reward Points,5.00%,500,10.00%,IRCTC Bookings,TRUE,IRCTC Vouchers,500,,,,,5000,15000,25000,50000,75000,125000
+SBI,SBI Card ELITE,Premium Lifestyle,Reward Points,2.00%,4999,10.00%,"Dining, Departmental Stores, International Spends",TRUE,Welcome Gift Voucher,5000,,,,,2001,6001,10001,20001,30001,50001
+SBI,SBI Card PRIME,Lifestyle,Reward Points,1.00%,2999,10.00%,"Dining, Groceries, Departmental Stores",FALSE,Welcome e-Gift Voucher,3000,,,,,1001,3001,5001,10001,15001,25001
+SBI,SBI Aurum,Super Premium Lifestyle,Reward Points,2.00%,9999,5.00%,International Spends,TRUE,Luxury Vouchers & Experiences,10000,,,,,2001,6001,10001,20001,30001,50001
+American Express,Gold Card,Rewards,Membership Rewards,0.70%,1000,2.00%,Retail Spends,FALSE,Bonus Membership Rewards Points,1000,,,,,700,2100,3500,7000,10500,17500
+American Express,Platinum Travel Credit Card,Travel,Membership Rewards,1.00%,3500,2.00%,Travel Spends,TRUE,Complimentary Travel Vouchers,3500,190000,15000 MR Points,400000,25000 MR Points + ₹10000 Taj Voucher,1000,18000,2500030000,2500035000,2500040000,2500050000
+American Express,Platinum ReserveSM,Premium Lifestyle,Membership Rewards,1.00%,5000,2.00%,Dining & International Spends,TRUE,Taj Stay Voucher,5000,,,,,1000,3000,5000,10000,15000,25000
+American Express,The Platinum Card®,Super Premium Lifestyle,Membership Rewards,1.00%,60000,2.00%,International Spends,TRUE,Complimentary Elite Statuses & Travel Credits,60000,,,,,1000,3000,5000,10000,15000,25000
+HSBC,HSBC Visa Platinum Credit Card,Lifestyle,Reward Points,1.00%,0,2.00%,Dining & Entertainment,FALSE,Welcome Vouchers,0,,,,,1000,3000,5000,10000,15000,25000
+HSBC,HSBC RuPay Platinum Credit Card,Rewards,Reward Points,1.00%,0,2.00%,UPI Transactions,FALSE,Welcome Vouchers,0,,,,,1000,3000,5000,10000,15000,25000
+HSBC,HSBC Live+ Credit Card,Groceries,Cashback,1.00%,0,5.00%,Groceries & Dining Spends,FALSE,Welcome Cashback,0,,,,,1000,3000,5000,10000,15000,25000
+HSBC,HSBC RuPay Cashback Credit Card,Shopping cashback,Cashback,1.00%,0,10.00%,Online Spends (Excl. Fuel/Wallet/Rent/EMI),FALSE,Welcome Cashback,0,,,,,1000,3000,5000,10000,15000,25000
+HSBC,HSBC TravelOne Credit Card,Travel,Air Miles,1.50%,5000,5.00%,Travel Bookings,TRUE,Complimentary Flight/Hotel Vouchers,5000,,,,,1500,4500,7500,15000,22500,37500
+HSBC,HSBC Premier Credit Card,Super Premium Lifestyle,Reward Points,2.00%,0,3.00%,International Spends,TRUE,Premier Privileges,0,,,,,2000,6000,10000,20000,30000,50000
+HSBC,HSBC Taj Credit Card,Travel,Reward Points,2.00%,5000,5.00%,Taj Stays & Services,TRUE,Complimentary Night Stay,5000,,,,,2000,6000,10000,20000,30000,50000
+Yes Bank,Kiwi,UPI,Cashback,0.50%,0,1.00%,UPI Transactions,FALSE,No Joining Fees,0,,,,,500,1500,2500,5000,7500,12500
+Federal Bank,Scapia,Travel,Scapia Coins,0.00%,0,10.00%,Booking on Scapia App,FALSE,Zero Forex Markup,0,,,,,0,0,0,0,0,0

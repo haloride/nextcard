@@ -1,0 +1,157 @@
+Make the changes as per this prompt -
+
+Goal: Design a mobile-first, multi-screen credit card recommendation flow with a bluish theme. The design must be clean, concise, and focused on high conversion (lovable).
+
+
+
+Theme: Minimalist, mobile-first, using a cool blue color palette (deep blue for headers, sky blue for primary actions, and soft light blue/gray for backgrounds).
+
+
+
+Flow Logic to Implement:
+
+
+
+Screen 1 (Landing): Welcome and call to action.
+
+Screen 2 (Eligibility): Capture monthly Income, age, and type of employment (Salaried or self-employed). This input determines the initial card list. - Based on the eligibility sheet, eliminate the cards for the user that they are ineligible for.
+
+Screen 3 (Spending): Capture the primary spending category (only one selection allowed). This filters the card list. These are the categories possible -
+
+Shopping cashback
+
+Fuel
+
+Entry-level Rewards
+
+Super Premium Lifestyle
+
+Food
+
+UPI
+
+Hotel Travel
+
+Travel Railway
+
+Premium Lifestyle
+
+Lifestyle
+
+Travel
+
+Sports
+
+Online
+
+Retail
+
+Rewards
+
+Groceries
+
+Forex
+
+
+
+Screen 4 (Existing cards): Ask the user if they have any credit cards.
+
+Show them a drop-down of the credit card lists we have of the 62 cards. Also show a 63rd option called 'Others'. 
+
+
+
+Screen 5 (Results): Display the top personalized match.
+
+there is a sheet card_scores_final.
+
+
+
+There for each of the credit cards. I have given a final score, depending on how much a customer spends in an year. And on the basis of that, the one with highest score should be recommended. Just go through that sheet as well. And ask me if you have any doubts,
+
+
+
+Content & UI Details:
+
+
+
+
+
+Screen 1: Welcome
+
+Title: Find Your Ideal Card. (Deep Blue, H1)
+
+Body: Stop guessing. Get the credit card that maximizes your spending. (Concise)
+
+Image/Icon: A simple, friendly credit card or target icon.
+
+Primary Button: Find my Credit Card (Sky Blue, high contrast)
+
+Screen 2: Eligibility Check
+
+Title: 🎯 First, Tell Us About You (Deep Blue)
+
+Input 1: Age - show the date picker
+
+Input 2 :Monthly Income (₹) (Placeholder: Required for eligibility)
+
+Input 3  Type of employment? (Chips switch Salaried/Self-employed)
+
+Primary Button: Next (Sky Blue)
+
+
+
+Screen 3: Spending Habits
+
+Title: 🛍️ Where Do You Spend Most? (Deep Blue)
+
+Instruction: Select one category that accounts for the majority of your monthly spending.
+
+Selection (Tiles/Buttons): Travel / Groceries / Fuel / Online Shopping / Dining / All Categories (Balanced) (Use visually distinct tiles that highlight blue on selection)
+
+Primary Button: Continue (Sky Blue)
+
+
+
+Screen 4: Existing Cards
+
+Title: 🛍️ Which Credit Cards do you own? (Deep Blue)
+
+Instruction: Choose all the credit cards that you own right now.
+
+Selection (searchable drop-down): A list of all the 62 credit cards from our list. (Balanced) (Use visually distinct tiles that highlight blue on selection)
+
+Primary Button: See My Top Matches (Sky Blue)
+
+
+
+
+
+Screen 5: Personalized Match
+
+Title: 🥇 Your Top Card Match (Deep Blue, inviting)
+
+Recommendation Card (Tile):
+
+Display a large, clean card image/placeholder.
+
+Card Name: [Recommended Card Name] (Bold)
+
+Key Benefit Tag: Why this is your match: [e.g., 5% back on Groceries] (Deep Blue text)
+
+Score Badge: 9.2/10 (Prominent, blue badge)
+
+Primary Button: Learn More & Apply (Bright Sky Blue, CTA)
+
+Secondary Link: See All Recommended Cards (Small text link below the main CTA)
+
+There are three sheets in the attached file. Sheet 1 - eligibility. I want you to use this to know all the cards that we have. And check the eligibility criteria. Sheet 2 - card_category I want you to use this to see which all cards belong to which category. category_1 and category_2 are both same. A card can be part of two categories. Sheet 3 - card_score_final I want you to use this sheet to provide recommendations. There for each of the credit cards. I have given a final score, depending on how much a customer spends in an year. And on the basis of that, the one with highest score should be recommended. Just go through that sheet as well. And ask me if you have any doubts,
+
+
+
+We will not be asking this to the user. We will assume that the user spends 40% of their salary on credit cards. So, someone with a monthly income of 50000, spends 20000 in a month. That is 240000 in a year. So, for that the 3 lakh score will be relevant.
+
+
+
+The flow of the user journey is as per the image attached.
+
+Do not use the term 'personalise' anywhere

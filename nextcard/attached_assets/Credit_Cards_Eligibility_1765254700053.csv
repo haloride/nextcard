@@ -1,0 +1,65 @@
+,,Salaried,,Self-employed,,Salaried,Self-employed
+bank_name,card_name,min_age,max_age,min_age,max_age,monthly_salary,monthly_salary
+HDFC Bank,Millenia,21,60,21,65,25000,50000
+HDFC Bank,Indian Oil,21,60,21,65,12000,16500
+HDFC Bank,Pixel play,21,60,21,65,25000,50000
+HDFC Bank,Freedom,21,60,21,65,25000,30000
+HDFC Bank,Infinia,21,60,21,65,500000,500000
+HDFC Bank,Diners club black,21,60,21,65,250000,250000
+HDFC Bank,Moneyback+,21,60,21,65,25000,30000
+HDFC Bank,Swiggy,21,60,21,65,25000,30000
+HDFC Bank,Tata neu plus,21,60,21,65,25000,30000
+HDFC Bank,Tata neu infinity,21,60,21,65,50000,100000
+HDFC Bank,Phonepe HDFC Bank Uno,21,60,21,65,25000,30000
+HDFC Bank,Marriott bonvoy,21,60,21,65,100000,125000
+HDFC Bank,IRCTC,21,60,21,65,25000,30000
+HDFC Bank,Diners club privilege,21,60,21,65,50000,75000
+HDFC Bank,Shoppers stop,21,60,21,65,25000,30000
+HDFC Bank,Shoppers stop black,21,60,21,65,75000,100000
+HDFC Bank,Regalia gold,21,60,21,65,150000,150000
+ICICI Bank,Coral,21,65,21,65,20000,20000
+ICICI Bank,Rubyx,21,65,21,65,20000,20000
+ICICI Bank,Sapphiro,21,65,21,65,75000,75000
+ICICI Bank,Emeralde Private (Metal),21,65,21,65,75000,75000
+ICICI Bank,Platinum Chip,21,65,21,65,100000,100000
+ICICI Bank,Amazon Pay ICICI,21,65,21,65,20000,20000
+ICICI Bank,HPCL (Coral/Super Saver),21,65,21,65,20000,20000
+ICICI Bank,MakeMyTrip ICICI,21,65,21,65,20000,20000
+ICICI Bank,Adani One ICICI Platinum,21,65,21,65,20000,20000
+ICICI Bank,Manchester United (Platinum/Signature),21,65,21,65,25000,25000
+ICICI Bank,Expressions Credit Card,21,65,21,65,20000,20000
+Axis Bank,Axis Bank Ace Credit Card,18,70,18,70,35000,50000
+Axis Bank,Axis Bank Neo Credit Card,18,70,18,70,20000,30000
+Axis Bank,Axis Bank My Zone Credit Card,18,70,18,70,25000,30000
+Axis Bank,Axis Bank Select Credit Card,18,70,18,70,50000,50000
+Axis Bank,Axis Bank Privilege Credit Card,18,70,18,70,50000,50000
+Axis Bank,Axis Bank Magnus Credit Card,18,70,18,70,100000,150000
+Axis Bank,Axis Bank Reserve Credit Card,18,70,18,70,Invite Only,Invite Only
+Axis Bank,Axis Bank Atlas Credit Card,18,70,18,70,100000,125000
+Axis Bank,Axis Bank Vistara Signature Credit Card,18,70,18,70,50000,50000
+Axis Bank,Flipkart Axis Bank Credit Card,18,70,18,70,15000,30000
+Axis Bank,IndianOil Axis Bank Credit Card,18,70,18,70,20000,25000
+Axis Bank,Axis Bank Burgundy Private Credit Card,18,70,18,70,1000000,1000000
+SBI,SimplyCLICK SBI Card,21,70,25,70,15000,15000
+SBI,SimplySAVE SBI Card,21,70,25,70,20000,20000
+SBI,Cashback SBI Card,21,70,25,70,20000,20000
+SBI,Flipkart SBI Credit Card,21,70,25,70,20000,20000
+SBI,BPCL SBI Card,21,70,25,70,20000,20000
+SBI,IRCTC SBI Platinum Card,21,70,25,70,20000,20000
+SBI,SBI Card ELITE,21,70,25,70,60000,60000
+SBI,SBI Card PRIME,21,70,25,70,32000,32000
+SBI,SBI Aurum,21,70,25,70,Invite Only,Invite Only
+American Express,Gold Card,18,65,18,65,50000,50000
+American Express,Platinum Travel Credit Card,18,65,18,65,50000,50000
+American Express,Platinum ReserveSM,18,65,18,65,50000,50000
+American Express,The Platinum Card®,18,65,18,65,208125,208125
+HSBC,HSBC Visa Platinum Credit Card,18,65,18,65,50000,50000
+HSBC,HSBC RuPay Platinum Credit Card,18,65,18,65,50000,50000
+HSBC,HSBC Live+ Credit Card,18,65,18,65,50000,50000
+HSBC,HSBC RuPay Cashback Credit Card,18,65,18,65,50000,50000
+HSBC,HSBC TravelOne Credit Card,18,65,18,65,50000,50000
+HSBC,HSBC Premier Credit Card,18,65,18,65,300000,300000
+HSBC,HSBC Taj Credit Card,25,75,25,75,325000,500000
+HSBC,HSBC Privé,18,65,18,65,Invite Only,Invite Only
+Yes Bank,Kiwi,21,60,21,60,25000,41666
+Federal Bank,Scapia,21,60,21,60,41666,41666
